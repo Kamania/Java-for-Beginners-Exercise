@@ -1,4 +1,4 @@
-package com.amigoscode.exercise6;
+package com.amigoscode.number_comparison;
 
 public class Exercise {
     public static void main(String[] args) {

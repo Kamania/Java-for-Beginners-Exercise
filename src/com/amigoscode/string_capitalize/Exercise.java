@@ -1,4 +1,4 @@
-package com.amigoscode.exercise5;
+package com.amigoscode.string_capitalize;
 
 public class Exercise {
     public static void main(String[] args) {

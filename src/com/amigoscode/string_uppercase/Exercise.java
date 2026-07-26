@@ -1,4 +1,4 @@
-package com.amigoscode.exercise4;
+package com.amigoscode.string_uppercase;
 
 public class Exercise {
     public static void main(String[] args) {

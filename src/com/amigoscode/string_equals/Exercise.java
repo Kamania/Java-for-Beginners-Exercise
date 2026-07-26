@@ -1,4 +1,4 @@
-package com.amigoscode.exercise3;
+package com.amigoscode.string_equals;
 
 public class Exercise {
     public static void main(String[] args) {

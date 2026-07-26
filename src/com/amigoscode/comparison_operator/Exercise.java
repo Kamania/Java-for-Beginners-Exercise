@@ -1,4 +1,4 @@
-package com.amigoscode.exercise2;
+package com.amigoscode.comparison_operator;
 
 public class Exercise {
     public static void main(String[] args) {
