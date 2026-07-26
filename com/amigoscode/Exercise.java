@@ -1,4 +1,4 @@
-package com.amigoscode;
+package com.chiira;
 
 public class Exercise {
     public static void main(String[] args) {
