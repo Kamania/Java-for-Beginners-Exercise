@@ -2,6 +2,12 @@ package com.amigoscode;
 
 public class Exercise {
     public static void main(String[] args) {
-        System.out.println("I can compile and run from the terminal. Hooray 🎉");
+        // Write a program that transform "amigoscode" to "Amigoscode"
+        String text = "amigoscode";
+        char firstChar = Character.toUpperCase(text.charAt(0));
+        String remaining = text.substring(1, text.length());
+
+        System.out.println(firstChar + remaining);
+
     }
 }
